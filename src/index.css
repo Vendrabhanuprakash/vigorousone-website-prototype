@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-carbon-ink: #0B0F14;
+  --color-slate-charcoal: #151B23;
+  --color-graphite-body: #475569;
+  --color-alabaster-bg: #F6F8FA;
+  --color-slate-wash: #EEF2F6;
+  --color-executive-cobalt: #0052CC;
+  --color-cobalt-hover: #0041A3;
+  --color-cobalt-tint: #E6F0FF;
+  --color-mineral-teal: #0F766E;
+  --color-teal-bright: #14B8A6;
+
+  --font-heading: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-carbon-ink);
+    background-color: #ffffff;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0052CC;
+    outline-offset: 2px;
+  }
+}
+
+/* Precision Swiss architectural subtle grid background utility */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(11, 15, 20, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 15, 20, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Custom thin scrollbar matching carbon & cobalt palette */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F8FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0052CC;
+}

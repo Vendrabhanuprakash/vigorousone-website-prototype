@@ -1,0 +1,6 @@
+{
+  "name": "VigorousONE — Enterprise Transformation Prototype",
+  "description": "Unofficial enterprise UI/UX redesign prototype for VigorousONE, preserving original brand identity, services, consulting-led delivery journey, insights, and careers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
